@@ -11,10 +11,10 @@ This is the page where users create questions. Users fill out all required field
 **High Priority**
 
 **Low Priority**
-1. <br>Add submit animation
+<br>1. Add submit animation
 
 **Optional Features/Ideas**
-1. <br>Ability to select question type (ie picture question, written response question)
+<br>1. Ability to select question type (ie picture question, written response question)
 
 ###Back End (server-side)
 
